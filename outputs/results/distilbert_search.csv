@@ -1,0 +1,7 @@
+learning_rate,max_length,best_checkpoint,val_f1,val_accuracy,selected
+2e-05,128,outputs/models/distilbert_search/lr_2e-05_ml_128/checkpoint-3422,0.9998426930942268,0.9998294970161978,True
+2e-05,256,outputs/models/distilbert_search/lr_2e-05_ml_256/checkpoint-1711,0.9996854356715948,0.9996589940323956,False
+3e-05,128,outputs/models/distilbert_search/lr_3e-05_ml_128/checkpoint-1711,0.999685336689742,0.9996589940323956,False
+3e-05,256,outputs/models/distilbert_search/lr_3e-05_ml_256/checkpoint-1711,0.9998426930942268,0.9998294970161978,False
+5e-05,128,outputs/models/distilbert_search/lr_5e-05_ml_128/checkpoint-3422,0.999685336689742,0.9996589940323956,False
+5e-05,256,outputs/models/distilbert_search/lr_5e-05_ml_256/checkpoint-3422,0.9998426930942268,0.9998294970161978,False

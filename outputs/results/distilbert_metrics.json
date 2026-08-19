@@ -1,0 +1,29 @@
+{
+  "validation": {
+    "loss": 0.00042997696436941624,
+    "model_preparation_time": 0.0006,
+    "accuracy": 0.9998294970161978,
+    "f1": 0.9998426930942268,
+    "precision": 1.0,
+    "recall": 0.9996854356715948,
+    "runtime": 10.4171,
+    "samples_per_second": 563.019,
+    "steps_per_second": 35.231,
+    "epoch": 0.0
+  },
+  "test": {
+    "loss": 0.002155469497665763,
+    "model_preparation_time": 0.0006,
+    "accuracy": 0.9996590521650187,
+    "f1": 0.9996854356715948,
+    "precision": 1.0,
+    "recall": 0.9993710691823899,
+    "runtime": 10.2871,
+    "samples_per_second": 570.23,
+    "steps_per_second": 35.676,
+    "epoch": 0.0
+  },
+  "selected_learning_rate": 2e-05,
+  "selected_max_length": 128,
+  "search_csv": "outputs/results/distilbert_search.csv"
+}

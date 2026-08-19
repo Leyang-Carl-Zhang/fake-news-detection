@@ -1,0 +1,32 @@
+============================================================
+Dataset quality report
+============================================================
+
+1. Basic stats
+   Total samples: 39103
+   Label distribution:
+      label=0 (fake): 17907 (45.8%)
+      label=1 (real): 21196 (54.2%)
+
+2. Exact duplicate text
+   Unique texts: 39103
+   Duplicate rows (removable): 0
+   Rows in any duplicate: 0, distinct texts: 0
+   Within fake (label=0): 0
+   Within real (label=1): 0
+   Texts with both labels (conflict): 0
+
+3. Text length (word count by space) by label
+   label=0 (fake): mean=429, median=385, min=2, max=8148
+   label=1 (real): mean=395, median=368, min=4, max=5181
+
+4. Sample rows per class
+   --- label=0 (fake) ---
+   [0] First Somali Refugee Elected In American History Subjected To Islamophobic Attack On November 8, 2016, Ilhan Omar made h...
+   [1] MY LAST VIDEO EVER?…Paul Joseph Watson Explains Why YouTube Is Censoring Conservatives This video should rock every advo...
+   [2] GOP Third-Party Candidate Live-Tweets Trump’s Foreign Policy Speech And DESTROYS Him (TWEETS) It s only been a few weeks...
+
+   --- label=1 (real) ---
+   [4] Iran warns U.S. against imposing further sanctions BEIRUT/DUBAI (Reuters) - Iran warned the United States against design...
+   [5] UK Lords appoint first woman to historic 'Black Rod' role LONDON (Reuters) - Britain s upper parliamentary chamber, the ...
+   [6] Anti-Assad nations say no to Syria reconstruction until political process on track NEW YORK (Reuters) - The United State...
